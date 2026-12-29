@@ -16,7 +16,9 @@ body{margin:0;background:#eef1f5;color:#20242a;font-family:"Segoe UI",Roboto,"He
 .araclar{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .araclar button{border:1px solid #c9bda3;background:#fff;border-radius:6px;padding:6px 10px;font-size:13px;cursor:pointer;min-height:34px}
 .araclar button:active{background:#f3ead7}
-.nasil{margin:10px 14px 0;padding:8px 12px;background:#f0f7ff;border:1px solid #b9d7f2;border-radius:8px;font-size:.9em}
+.nasil{position:relative;margin:10px 14px 0;padding:8px 34px 8px 12px;background:#f0f7ff;border:1px solid #b9d7f2;border-radius:8px;font-size:.9em}
+.nasil-kapat{position:absolute;top:4px;right:6px;width:26px;height:26px;border:0;border-radius:50%;background:transparent;color:#555;font-size:20px;line-height:26px;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.nasil-kapat:hover,.nasil-kapat:active{background:#dbe9f7}
 #uyari{margin:8px 14px 0;padding:8px 12px;background:#fff3cd;border:1px solid #e0b400;border-radius:8px;font-size:.9em}
 #uyari[hidden]{display:none}
 #bg-not{margin:8px 14px 0;padding:8px 12px;background:#e8f1fb;border:1px solid #9cc2ee;border-radius:8px;font-size:.88em;display:flex;gap:8px;align-items:flex-start}
@@ -76,7 +78,7 @@ table.tablo td,table.tablo th{padding:4px 8px;vertical-align:middle}
 <b>iPhone:</b> Dosyayı <i>Paylaş → Documents (veya başka bir tarayıcı uygulaması)</i> ile açın ya da öğretmeninizden bağlantı isteyin.<br>
 <b>Android:</b> Dosyayı kaydedip Chrome ile açın.</div></noscript>
 <div id="uyari" hidden>Formüllerin görünmesi için internet bağlantısı gerekir. Bağlanıp sayfayı yenileyin. Dosyayı WhatsApp içinde değil, tarayıcıda (Chrome / Safari) açın.</div>
-<aside class="nasil"><strong>Nasıl kullanılır?</strong> Bir şıkka dokunarak cevabını dene (yeşil: doğru, kırmızı: yanlış). Sorunun başındaki <strong>Cevap</strong> düğmesi doğru şıkkı ve varsa çözümü gösterir.</aside>
+<aside class="nasil"><strong>Nasıl kullanılır?</strong> Bir şıkka dokunarak cevabını dene (yeşil: doğru, kırmızı: yanlış). Sorunun başındaki <strong>Cevap</strong> düğmesi doğru şıkkı ve varsa çözümü gösterir.<button type="button" class="nasil-kapat" aria-label="Kapat" title="Kapat" onclick="this.parentNode.remove()">×</button></aside>
 <main class="icerik">
 
 <span id="_Toc243084187"></span><div class="AnaKonu">
